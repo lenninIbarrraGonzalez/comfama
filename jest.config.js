@@ -26,4 +26,5 @@ module.exports = {
     setupFiles: [`<rootDir>/loadershim.js`],
     testEnvironment: `jsdom`,
     setupFilesAfterEnv: ['<rootDir>/src/setupTests.js'],
+    coverageReporters : ['lcov', 'text', 'json', 'clover' ],
 };
