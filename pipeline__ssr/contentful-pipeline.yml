@@ -1,0 +1,24 @@
+trigger:
+  - content
+
+pool:
+  vmImage: ubuntu-latest
+
+variables:
+  - template: variables/contentful-vars.yml
+  - template: variables/general-vars.yml
+  - template: variables/pdn-vars.yml
+
+resources:
+  repositories:
+    - repository: Shared
+      type: git
+      name: Tecnologia/Comfama.Portal.Shared
+      ref: $(SHARED_BRANCH)
+    - repository: Templates
+      type: git
+      name: Tecnologia/PipelineArtifacsTemplete
+      ref: master
+
+stages:
+  - template: pipeline-templates/contentful/DeployContent-ssr-Template.yml@Templates

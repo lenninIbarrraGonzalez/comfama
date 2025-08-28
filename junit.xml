@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="jest tests" tests="23" failures="0" errors="0" time="0.55">
+  <testsuite name="VaccinationService - Comprehensive Coverage Tests" errors="0" failures="0" skipped="0" timestamp="2025-08-27T23:13:54" time="0.31" tests="23">
+    <testcase classname="VaccinationService - Comprehensive Coverage Tests debería obtener un nuevo token cuando no existe token válido" name="VaccinationService - Comprehensive Coverage Tests debería obtener un nuevo token cuando no existe token válido" time="0.002">
+    </testcase>
+    <testcase classname="VaccinationService - Comprehensive Coverage Tests debería usar token válido del sessionStorage cuando tokenInfo es null" name="VaccinationService - Comprehensive Coverage Tests debería usar token válido del sessionStorage cuando tokenInfo es null" time="0.001">
+    </testcase>
+    <testcase classname="VaccinationService - Comprehensive Coverage Tests debería actualizar tokenInfo cuando el token del sessionStorage es diferente" name="VaccinationService - Comprehensive Coverage Tests debería actualizar tokenInfo cuando el token del sessionStorage es diferente" time="0.001">
+    </testcase>
+    <testcase classname="VaccinationService - Comprehensive Coverage Tests debería manejar error HTTP en obtención de token" name="VaccinationService - Comprehensive Coverage Tests debería manejar error HTTP en obtención de token" time="0.015">
+    </testcase>
+    <testcase classname="VaccinationService - Comprehensive Coverage Tests debería obtener datos de biológicos correctamente" name="VaccinationService - Comprehensive Coverage Tests debería obtener datos de biológicos correctamente" time="0.001">
+    </testcase>
+    <testcase classname="VaccinationService - Comprehensive Coverage Tests debería manejar errores HTTP en fetchBiologicos" name="VaccinationService - Comprehensive Coverage Tests debería manejar errores HTTP en fetchBiologicos" time="0.001">
+    </testcase>
+    <testcase classname="VaccinationService - Comprehensive Coverage Tests debería manejar respuesta vacía de biológicos correctamente" name="VaccinationService - Comprehensive Coverage Tests debería manejar respuesta vacía de biológicos correctamente" time="0">
+    </testcase>
+    <testcase classname="VaccinationService - Comprehensive Coverage Tests debería obtener datos de sedes correctamente" name="VaccinationService - Comprehensive Coverage Tests debería obtener datos de sedes correctamente" time="0">
+    </testcase>
+    <testcase classname="VaccinationService - Comprehensive Coverage Tests debería manejar errores HTTP en fetchSedes" name="VaccinationService - Comprehensive Coverage Tests debería manejar errores HTTP en fetchSedes" time="0.001">
+    </testcase>
+    <testcase classname="VaccinationService - Comprehensive Coverage Tests debería manejar respuesta vacía de sedes correctamente" name="VaccinationService - Comprehensive Coverage Tests debería manejar respuesta vacía de sedes correctamente" time="0">
+    </testcase>
+    <testcase classname="VaccinationService - Comprehensive Coverage Tests debería obtener datos de vacunas con token válido existente" name="VaccinationService - Comprehensive Coverage Tests debería obtener datos de vacunas con token válido existente" time="0.002">
+    </testcase>
+    <testcase classname="VaccinationService - Comprehensive Coverage Tests debería manejar errores HTTP en fetchVacunas" name="VaccinationService - Comprehensive Coverage Tests debería manejar errores HTTP en fetchVacunas" time="0.001">
+    </testcase>
+    <testcase classname="VaccinationService - Comprehensive Coverage Tests debería manejar respuesta vacía de vacunas correctamente" name="VaccinationService - Comprehensive Coverage Tests debería manejar respuesta vacía de vacunas correctamente" time="0">
+    </testcase>
+    <testcase classname="VaccinationService - Comprehensive Coverage Tests debería manejar errores de red en obtención de token" name="VaccinationService - Comprehensive Coverage Tests debería manejar errores de red en obtención de token" time="0.001">
+    </testcase>
+    <testcase classname="VaccinationService - Comprehensive Coverage Tests debería permitir establecer y obtener tokenInfo" name="VaccinationService - Comprehensive Coverage Tests debería permitir establecer y obtener tokenInfo" time="0">
+    </testcase>
+    <testcase classname="VaccinationService - Comprehensive Coverage Tests debería obtener nuevo token antes de consultar vacunas cuando no hay token válido" name="VaccinationService - Comprehensive Coverage Tests debería obtener nuevo token antes de consultar vacunas cuando no hay token válido" time="0.001">
+    </testcase>
+    <testcase classname="VaccinationService - Comprehensive Coverage Tests debería obtener datos de patologías correctamente" name="VaccinationService - Comprehensive Coverage Tests debería obtener datos de patologías correctamente" time="0">
+    </testcase>
+    <testcase classname="VaccinationService - Comprehensive Coverage Tests debería manejar patologías con DescripcionPatologia undefined" name="VaccinationService - Comprehensive Coverage Tests debería manejar patologías con DescripcionPatologia undefined" time="0">
+    </testcase>
+    <testcase classname="VaccinationService - Comprehensive Coverage Tests debería manejar errores HTTP en fetchPatologias devolviendo array vacío" name="VaccinationService - Comprehensive Coverage Tests debería manejar errores HTTP en fetchPatologias devolviendo array vacío" time="0">
+    </testcase>
+    <testcase classname="VaccinationService - Comprehensive Coverage Tests debería manejar respuesta con code diferente a 200 en fetchPatologias" name="VaccinationService - Comprehensive Coverage Tests debería manejar respuesta con code diferente a 200 en fetchPatologias" time="0">
+    </testcase>
+    <testcase classname="VaccinationService - Comprehensive Coverage Tests debería manejar respuesta sin array de patología" name="VaccinationService - Comprehensive Coverage Tests debería manejar respuesta sin array de patología" time="0">
+    </testcase>
+    <testcase classname="VaccinationService - Comprehensive Coverage Tests debería manejar errores de red en fetchPatologias devolviendo array vacío" name="VaccinationService - Comprehensive Coverage Tests debería manejar errores de red en fetchPatologias devolviendo array vacío" time="0">
+    </testcase>
+    <testcase classname="VaccinationService - Comprehensive Coverage Tests debería manejar estructura de respuesta completamente inesperada en fetchPatologias" name="VaccinationService - Comprehensive Coverage Tests debería manejar estructura de respuesta completamente inesperada en fetchPatologias" time="0.001">
+    </testcase>
+  </testsuite>
+</testsuites>

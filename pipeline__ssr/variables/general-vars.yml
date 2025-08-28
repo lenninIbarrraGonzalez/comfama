@@ -1,0 +1,9 @@
+variables:
+    NODE_VERSION: '20.14.0'
+    PROJECT: 'mi-proyecto'
+    REPO_NAME: 'Comfama.Mi.Proyecto.Front'
+    SHARED_BRANCH_COMMAND: 's/$(REPO_NAME)/src/shared'
+    USE_SHARED: 'false'
+    PATH_PUBLISH_BUILD: '$(System.DefaultWorkingDirectory)/$(REPO_NAME)/public'
+    CONFIG_REGISTRY: 'npm config set registry https://registry.npmjs.org/'
+    DOCKER_ARGUMENT: 'NPM_TOKEN=#{npm_token}#'

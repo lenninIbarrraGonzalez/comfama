@@ -1,0 +1,7 @@
+node_modules/
+.cache/
+public
+coverage
+src/gatsby-types.d.ts
+.scannerwork
+gatsby-config.js

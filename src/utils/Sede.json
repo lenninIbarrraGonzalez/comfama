@@ -1,0 +1,46 @@
+{
+    "code": 200,
+    "message": "OK",
+    "sede": [
+	  {
+		"IdSede": 2679,
+		"Descripcion": "CIS COMFAMA COPACABANA"
+	  },
+	  {
+		"IdSede": 26,
+		"Descripcion": "CIS COMFAMA ITAGUI"
+	  },
+	  {
+		"IdSede": 27,
+		"Descripcion": "CIS COMFAMA ENVIGADO"
+	  },
+	  {
+		"IdSede": 29,
+		"Descripcion": "CIS COMFAMA SAN IGNACIO"
+	  },
+	  {
+		"IdSede": 30,
+		"Descripcion": "CIS COMFAMA MANRIQUE"
+	  },
+	  {
+		"IdSede": 31,
+		"Descripcion": "CIS COMFAMA ARANJUEZ"
+	  },
+	  {
+		"IdSede": 32,
+		"Descripcion": "CIS COMFAMA GIRARDOTA"
+	  },
+	  {
+		"IdSede": 33,
+		"Descripcion": "CIS COMFAMA LA CEJA"
+	  },
+	  {
+		"IdSede": 34,
+		"Descripcion": "CIS COMFAMA CALDAS"
+	  },
+	  {
+		"IdSede": 37,
+		"Descripcion": "CIS COMFAMA BELLO"
+	  }
+	]
+}

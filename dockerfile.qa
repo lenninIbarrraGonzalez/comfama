@@ -1,0 +1,14 @@
+FROM node:lts-buster
+WORKDIR /miproyecto
+COPY .npmrc .npmrc
+COPY package*.json .
+RUN npm install
+RUN rm -rf .npmrc
+COPY . .
+RUN useradd -d /home/miproyectohome -m -s /bin/sh miproyectohome
+RUN chown -R miproyectohome:miproyectohome /miproyecto
+USER miproyectohome
+RUN npm run build:qa
+EXPOSE 8080
+# recuerda verificar el uso del parámetro --prefix-paths
+CMD ["node", "node_modules/gatsby/dist/bin/gatsby.js", "serve", "--prefix-paths", "-H", "0.0.0.0", "-p", "8080"]

@@ -1,0 +1,10 @@
+variables:
+    AWS_BUCKET_S3: 's3://pdn-$(PROJECT)/mi-proyecto'
+    AWS_CDN_DISTRIBUTION: 'AAAAAAAAAAAAA'
+    GATSBY_ACTIVE_ENV: 'pdn'
+    ENVIRONMENT: 'PDN'
+    SERVCONN: 'AWS-PDN'
+    SHARED_BRANCH: 'master'
+    AWS_ARGUMENTS_S3_MASTER: '$(System.DefaultWorkingDirectory)/$(REPO_NAME)/public/ $(AWS_BUCKET_S3) --recursive'
+    AWS_ARGUMENTS_METADATA_MASTER: '$(System.DefaultWorkingDirectory)/$(REPO_NAME)/public/ $(AWS_BUCKET_S3) --recursive --exclude * --include *.js --no-guess-mime-type --content-type="application/javascript" --metadata-directive="REPLACE"'
+    BUILD_COMMAND_PDN: 'npm run build:pdn'

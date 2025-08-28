@@ -1,0 +1,20 @@
+trigger:
+    - content
+
+variables:
+    - template: variables/contentful-vars.yml
+
+resources:
+    repositories:
+        - repository: Shared
+          type: git
+          name: Tecnologia/Comfama.Portal.Shared
+          ref: $(SHARED_BRANCH)
+
+        - repository: Templates
+          type: git
+          name: Tecnologia/PipelineArtifacsTemplete
+          ref: master
+
+stages:
+    - template: pipeline-templates/contentful/DeployContent-Template.yml@Templates

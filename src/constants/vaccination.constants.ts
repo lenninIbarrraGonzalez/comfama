@@ -1,0 +1,20 @@
+export const VACCINATION_CONFIG = {
+    INITIAL_COD_MAT_SIEPS: '0',
+    TOKEN_MARGIN_SECONDS: 30,
+    TOKEN_DURATION_MINUTES: 3,
+    SESSION_STORAGE_KEY: 'vacunas_token_info',
+} as const;
+
+export const API_ENDPOINTS = {
+    CONSULTAR:
+        process.env.GATSBY_MI_API_CONSULTARINVENTARIOVACUNACION_URL || '',
+    BIOLOGICO: process.env.GATSBY_MI_API_CONSULTARBIOLOGICOVACUNACION_URL || '',
+    SEDE: process.env.GATSBY_MI_API_CONSULTARSEDEVACUNACION_URL || '',
+    TOKEN: process.env.GATSBY_MI_API_TOKEN_URL || '',
+    PATOLOGICO: process.env.GATSBY_MI_API_CONSULTARPATOLOGIA_URL || '',
+} as const;
+
+export const API_CONFIG = {
+    API_KEY: process.env.GATSBY_MI_API_TOKEN_APIKEY!,
+    ORIGIN: process.env.GATSBY_MI_API_TOKEN_ORIGIN!,
+} as const;

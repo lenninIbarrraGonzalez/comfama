@@ -1,0 +1,11 @@
+variables:
+    aws-account: '111111111111'
+    ecr-repository: 'comfama/mi-proyecto'
+    aws-conn: 'AWS-PDN-BACK'
+    k8s-conn: 'Kubernetes-PDN'
+    namespace: 'mi-namespace-pdn'
+    k8s-deployment: 'mi-proyecto'
+    SHARED_BRANCH: 'master'
+    BUILD_COMMAND: 'npm run build:pdn'
+    DOCKERFILE_PATH: '$(System.DefaultWorkingDirectory)/$(REPO_NAME)/dockerfile.pdn'
+    DOCKER_BUILD: 'docker build --build-arg $(DOCKER_ARGUMENT) --no-cache --tag=$(aws-account).dkr.ecr.us-east-1.amazonaws.com/$(ecr-repository):latest . -f $(DOCKERFILE_PATH)'

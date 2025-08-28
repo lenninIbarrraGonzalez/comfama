@@ -1,0 +1,12 @@
+variables:
+    AWS_BUCKET_S3: 's3://dev-$(PROJECT)/mi-proyecto'
+    AWS_CDN_DISTRIBUTION: 'CCCCCCCCCCCCC'
+    GATSBY_ACTIVE_ENV: 'dev'
+    ENVIRONMENT: 'DEV'
+    SERVCONN: 'AWS-DEV'
+    SHARED_BRANCH: 'master'
+    approvalUser: 'UserApprovalDevQaMentoria'
+    AWS_ARGUMENTS_S3: '$(System.DefaultWorkingDirectory)/$(REPO_NAME)/public/ $(AWS_BUCKET_S3) --recursive'
+    AWS_ARGUMENTS_METADATA: '$(System.DefaultWorkingDirectory)/$(REPO_NAME)/public/ $(AWS_BUCKET_S3) --recursive --exclude * --include *.js --no-guess-mime-type --content-type="application/javascript" --metadata-directive="REPLACE"'
+    BUILD_COMMAND: 'npm run build:dev'
+

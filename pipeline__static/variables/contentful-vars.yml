@@ -1,0 +1,12 @@
+variables:
+    NODE_VERSION: '20.14.0'
+    PROJECT: 'mi-proyecto-portal-home'
+    REPO_NAME: 'Comfama.Mi.Proyecto.Front'
+    AWS_BUCKET_S3: 's3://pdn-$(PROJECT)/mi-proyecto'
+    AWS_CDN_DISTRIBUTION: 'AAAAAAAAAAAAA'
+    GATSBY_ACTIVE_ENV: 'pdn'
+    ENVIRONMENT: 'PDN'
+    SERVCONN: 'AWS-PDN'
+    SHARED_BRANCH: 'master'
+    # recuerda verificar el uso del parámetro --prefix-paths
+    BUILD_COMMAND: 'gatsby build --prefix-paths'

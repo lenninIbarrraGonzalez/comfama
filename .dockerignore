@@ -1,0 +1,14 @@
+.git
+node_modules
+.eslint*
+.husky*
+.prettier*
+.git*
+.vscode
+README.md
+public
+.cache
+coverage
+pipeline
+pipeline__ssr
+pipeline__static

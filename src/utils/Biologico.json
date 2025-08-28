@@ -1,0 +1,46 @@
+{
+    "code": 200,
+    "message": "OK",
+    "biologico": [
+	  {
+		"IdBiologico": 1,
+		"Descripcion": "POLIO - PAI"
+	  },
+	  {
+		"IdBiologico": 2,
+		"Descripcion": "DPT - PAI"
+	  },
+	  {
+		"IdBiologico": 3,
+		"Descripcion": "BCG - PAI. la reemplaza el codigo 10"
+	  },
+	  {
+		"IdBiologico": 4,
+		"Descripcion": "TRIPLE VIRAL - PAI"
+	  },
+	  {
+		"IdBiologico": 5,
+		"Descripcion": "PENTAVALENTE - PAI"
+	  },
+	  {
+		"IdBiologico": 6,
+		"Descripcion": "TOXOIDE TETANICO - PAI"
+	  },
+	  {
+		"IdBiologico": 8,
+		"Descripcion": "SARAMPION- PAI"
+	  },
+	  {
+		"IdBiologico": 9,
+		"Descripcion": "ANTIAMARILICA - PAI"
+	  },
+	  {
+		"IdBiologico": 10,
+		"Descripcion": "BCG – PAI CONTINGENCIA COD 03"
+	  },
+	  {
+		"IdBiologico": 11,
+		"Descripcion": "MENINGOCOCO - PAI"
+	  } 
+	]
+}

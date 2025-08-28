@@ -1,0 +1,12 @@
+variables:
+    aws-account: '333333333333'
+    ecr-repository: 'comfama/mi-proyecto'
+    aws-conn: 'AWS-DEV-BACK'
+    k8s-conn: 'Kubernetes-DEV'
+    namespace: 'mi-namespace-dev'
+    k8s-deployment: 'mi-proyecto'
+    SHARED_BRANCH: 'Develop'
+    BUILD_COMMAND: 'npm run build:dev'
+    DOCKERFILE_PATH: '$(System.DefaultWorkingDirectory)/$(REPO_NAME)/dockerfile.dev'
+    DOCKER_BUILD: 'docker build --build-arg $(DOCKER_ARGUMENT) --no-cache --tag=$(aws-account).dkr.ecr.us-east-1.amazonaws.com/$(ecr-repository):latest . -f $(DOCKERFILE_PATH)'
+    approvalUser: 'UserApprovalDevQaMentoria'
