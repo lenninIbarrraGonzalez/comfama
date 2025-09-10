@@ -3,6 +3,9 @@
     "version": "1.0.0",
     "private": true,
     "description": "baseline-front-comfama",
+    "engines": {
+        "node": "22.19.0"
+    },
     "author": "Daniel Molina",
     "keywords": [
         "gatsby"
@@ -32,7 +35,7 @@
     },
     "dependencies": {
         "@comfama/comfama-idaptive-auth": "^1.0.0",
-        "@comfama/comfama-ui": "^1.6.2",
+        "@comfama/comfama-ui": "^1.11.3",
         "dotenv": "^16.4.5",
         "gatsby": "^5.13.5",
         "gatsby-plugin-alias-imports": "^1.0.5",
