@@ -1,11 +1,9 @@
 import {
-    TokenInfo,
     VacunaItem,
     Biologico,
     Sede,
 } from '../types/vaccination.types';
-import { API_ENDPOINTS, API_CONFIG } from '../constants/vaccination.constants';
-import { tokenUtils } from '../utils/token.utils';
+import { API_ENDPOINTS } from '../constants/vaccination.constants';
 
 // Agregar el tipo Patologia
 export interface Patologia {
@@ -14,64 +12,16 @@ export interface Patologia {
 }
 
 class VaccinationService {
-    private tokenInfo: TokenInfo | null = null;
-
-    async getTokenIfNecessary(): Promise<string> {
-        const tokenActual = tokenUtils.getFromSession();
-
-        if (tokenUtils.isValid(tokenActual)) {
-            if (
-                !this.tokenInfo ||
-                this.tokenInfo.token !== tokenActual!.token
-            ) {
-                this.tokenInfo = tokenActual;
-            }
-            return tokenActual!.token;
-        }
-
-        try {
-            const tokenResponse = await fetch(API_ENDPOINTS.TOKEN, {
-                method: 'POST',
-                mode: 'cors',
-                headers: {
-                    apikey: API_CONFIG.API_KEY,
-                    Origin: API_CONFIG.ORIGIN,
-                    'Content-Type': 'application/json',
-                },
-                body: JSON.stringify({ action: 'getJWT' }),
-            });
-
-            if (!tokenResponse.ok) {
-                throw new Error('Error al obtener el token');
-            }
-
-            const tokenData = await tokenResponse.json();
-            const nuevoToken = tokenData.data.id_token;
-            const nuevaTokenInfo = tokenUtils.createTokenInfo(nuevoToken);
-
-            this.tokenInfo = nuevaTokenInfo;
-            tokenUtils.saveToSession(nuevaTokenInfo);
-
-            return nuevoToken;
-        } catch (error) {
-            throw new Error(
-                'Error al obtener el token: ' + (error as Error).message
-            );
-        }
-    }
-
     async fetchVacunas(codigoMaterial: string): Promise<VacunaItem[]> {
-        const token = await this.getTokenIfNecessary();
-
         const url = new URL(API_ENDPOINTS.CONSULTAR);
         url.searchParams.append('COD_MAT_SIEPS', codigoMaterial);
-        url.searchParams.append('Token', token);
+        url.searchParams.append('Token', 'na');
 
         const response = await fetch(url.toString(), {
             method: 'GET',
             headers: {
                 Accept: 'application/json',
-                Authorization: `Bearer ${token}`,
+                Authorization: 'Bearer na',
             },
             mode: 'cors',
         });
@@ -173,14 +123,6 @@ class VaccinationService {
             );
             return [];
         }
-    }
-
-    setTokenInfo(tokenInfo: TokenInfo | null): void {
-        this.tokenInfo = tokenInfo;
-    }
-
-    getTokenInfo(): TokenInfo | null {
-        return this.tokenInfo;
     }
 }
 

@@ -5,3 +5,4 @@ coverage
 src/gatsby-types.d.ts
 .scannerwork
 gatsby-config.js
+env
