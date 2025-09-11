@@ -13,6 +13,7 @@ import {
     VaccinationFilters,
 } from '../types/vaccination.types';
 import { usePatologiaData } from '@/hooks/usePatologiaData';
+import { useDebounce } from '@/hooks/useDebounce';
 
 interface VaccinationFiltersProps {
     filters: VaccinationFilters;
@@ -37,9 +38,15 @@ export const VaccinationFiltersComponent: React.FC<VaccinationFiltersProps> = ({
         yaSeCargoInicio,
     } = usePatologiaData();
 
+    // Debounce para el filtro de nombre de biológico
+    const debouncedNombreBiologico = useDebounce(filters.nombreBiologico, 700);
+    
+    // Debounce para el filtro de patología
+    const debouncedPatologia = useDebounce(filters.patologia, 700);
+
     // Solo usar patologías si ya se cargaron y hay filtro activo
     const shouldUsePatologias =
-        yaSeCargoInicio && filters.patologia && filters.patologia.trim() !== '';
+        yaSeCargoInicio && debouncedPatologia && debouncedPatologia.trim() !== '';
 
     // Función para buscar IDs de biológicos que contengan el texto de patología
     const getBiologicosIdsByPatologia = useMemo(() => {
@@ -48,23 +55,23 @@ export const VaccinationFiltersComponent: React.FC<VaccinationFiltersProps> = ({
         }
 
         try {
-            const patologiasEncontradas = searchPatologias(filters.patologia);
+            const patologiasEncontradas = searchPatologias(debouncedPatologia);
             return patologiasEncontradas.map((p) => p.IdBiologico.toString());
         } catch (error) {
             console.error('Error buscando patologías:', error);
             return [];
         }
-    }, [filters.patologia, searchPatologias, shouldUsePatologias]);
+    }, [debouncedPatologia, searchPatologias, shouldUsePatologias]);
 
     // Filtrar biológicos basado en el texto del nombre Y la patología
     const biologicosFiltrados = useMemo(() => {
         let filtrados = [...biologicos];
 
-        // Filtrar por nombre de biológico
-        if (filters.nombreBiologico && filters.nombreBiologico.trim() !== '') {
+        // Filtrar por nombre de biológico (usando el valor debounced)
+        if (debouncedNombreBiologico && debouncedNombreBiologico.trim() !== '') {
             filtrados = filtrados.filter((b) =>
                 b.Descripcion.toLowerCase().includes(
-                    filters.nombreBiologico.toLowerCase().trim()
+                    debouncedNombreBiologico.toLowerCase().trim()
                 )
             );
         }
@@ -85,7 +92,7 @@ export const VaccinationFiltersComponent: React.FC<VaccinationFiltersProps> = ({
         return filtrados;
     }, [
         biologicos,
-        filters.nombreBiologico,
+        debouncedNombreBiologico,
         shouldUsePatologias,
         getBiologicosIdsByPatologia,
         yaSeCargoInicio,
