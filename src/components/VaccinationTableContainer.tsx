@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { Paper, Typography, Button, Box } from '@comfama/comfama-ui';
 import { useVaccinationData } from '../hooks/useVaccinationData';
 import { useVaccinationFilters } from '../hooks/useVaccinationFilters';
@@ -7,6 +7,7 @@ import { VaccinationDataTable } from './VaccinationDataTable';
 import { LoadingAndError } from './LoadingAndError';
 import { excelUtils } from '../utils/excel.utils';
 import { VACCINATION_CONFIG } from '../constants/vaccination.constants';
+import { useDebounce } from '../hooks/useDebounce';
 
 const VaccinationTableContainer: React.FC = () => {
     const { datos, biologicos, sedes, cargando, error, fetchVacunas } =
@@ -15,14 +16,21 @@ const VaccinationTableContainer: React.FC = () => {
     const { filters, filteredData, updateFilter, resetFilters } =
         useVaccinationFilters(datos);
 
-    const handleBiologicoChange = (value: string) => {
-        updateFilter('biologico', value);
+    // Debounce para el filtro de biológico para evitar llamadas excesivas a la API
+    const debouncedBiologico = useDebounce(filters.biologico, 700);
 
-        if (value !== '') {
-            fetchVacunas(value);
+    // Efecto para hacer la llamada a la API cuando cambie el biológico debounced
+    useEffect(() => {
+        if (debouncedBiologico !== '') {
+            fetchVacunas(debouncedBiologico);
         } else {
             fetchVacunas(VACCINATION_CONFIG.INITIAL_COD_MAT_SIEPS);
         }
+    }, [debouncedBiologico, fetchVacunas]);
+
+    const handleBiologicoChange = (value: string) => {
+        updateFilter('biologico', value);
+        // La llamada a la API se maneja en el useEffect con debounce
     };
 
     const handleExportExcel = () => {
