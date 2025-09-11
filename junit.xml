@@ -1,57 +1,57 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuites name="jest tests" tests="26" failures="0" errors="0" time="2.857">
-  <testsuite name="VaccinationService - 100% Coverage" errors="0" failures="0" skipped="0" timestamp="2025-09-11T20:57:25" time="1.966" tests="26">
-    <testcase classname="VaccinationService - 100% Coverage fetchVacunas debería construir URL correcta con parámetros y headers" name="VaccinationService - 100% Coverage fetchVacunas debería construir URL correcta con parámetros y headers" time="0.013">
+<testsuites name="jest tests" tests="26" failures="0" errors="0" time="48.78">
+  <testsuite name="VaccinationService - 100% Coverage" errors="0" failures="0" skipped="0" timestamp="2025-09-11T21:46:03" time="13.414" tests="26">
+    <testcase classname="VaccinationService - 100% Coverage fetchVacunas debería construir URL correcta con parámetros y headers" name="VaccinationService - 100% Coverage fetchVacunas debería construir URL correcta con parámetros y headers" time="0.007">
     </testcase>
-    <testcase classname="VaccinationService - 100% Coverage fetchVacunas debería lanzar error cuando response.ok es false" name="VaccinationService - 100% Coverage fetchVacunas debería lanzar error cuando response.ok es false" time="0.045">
+    <testcase classname="VaccinationService - 100% Coverage fetchVacunas debería lanzar error cuando response.ok es false" name="VaccinationService - 100% Coverage fetchVacunas debería lanzar error cuando response.ok es false" time="0.118">
     </testcase>
-    <testcase classname="VaccinationService - 100% Coverage fetchVacunas debería retornar array vacío cuando data.RESPONSE no es array" name="VaccinationService - 100% Coverage fetchVacunas debería retornar array vacío cuando data.RESPONSE no es array" time="0.003">
+    <testcase classname="VaccinationService - 100% Coverage fetchVacunas debería retornar array vacío cuando data.RESPONSE no es array" name="VaccinationService - 100% Coverage fetchVacunas debería retornar array vacío cuando data.RESPONSE no es array" time="0.002">
     </testcase>
     <testcase classname="VaccinationService - 100% Coverage fetchVacunas debería retornar array vacío cuando data.RESPONSE es null" name="VaccinationService - 100% Coverage fetchVacunas debería retornar array vacío cuando data.RESPONSE es null" time="0.002">
     </testcase>
-    <testcase classname="VaccinationService - 100% Coverage fetchVacunas debería retornar array vacío cuando data.RESPONSE es undefined" name="VaccinationService - 100% Coverage fetchVacunas debería retornar array vacío cuando data.RESPONSE es undefined" time="0.003">
+    <testcase classname="VaccinationService - 100% Coverage fetchVacunas debería retornar array vacío cuando data.RESPONSE es undefined" name="VaccinationService - 100% Coverage fetchVacunas debería retornar array vacío cuando data.RESPONSE es undefined" time="0.002">
     </testcase>
-    <testcase classname="VaccinationService - 100% Coverage fetchBiologicos debería retornar datos mapeados correctamente" name="VaccinationService - 100% Coverage fetchBiologicos debería retornar datos mapeados correctamente" time="0.004">
+    <testcase classname="VaccinationService - 100% Coverage fetchBiologicos debería retornar datos mapeados correctamente" name="VaccinationService - 100% Coverage fetchBiologicos debería retornar datos mapeados correctamente" time="0.002">
     </testcase>
     <testcase classname="VaccinationService - 100% Coverage fetchBiologicos debería lanzar error cuando response.ok es false" name="VaccinationService - 100% Coverage fetchBiologicos debería lanzar error cuando response.ok es false" time="0.002">
     </testcase>
     <testcase classname="VaccinationService - 100% Coverage fetchBiologicos debería retornar array vacío cuando data.biologico no es array" name="VaccinationService - 100% Coverage fetchBiologicos debería retornar array vacío cuando data.biologico no es array" time="0.001">
     </testcase>
-    <testcase classname="VaccinationService - 100% Coverage fetchBiologicos debería retornar array vacío cuando data.biologico es undefined" name="VaccinationService - 100% Coverage fetchBiologicos debería retornar array vacío cuando data.biologico es undefined" time="0.002">
+    <testcase classname="VaccinationService - 100% Coverage fetchBiologicos debería retornar array vacío cuando data.biologico es undefined" name="VaccinationService - 100% Coverage fetchBiologicos debería retornar array vacío cuando data.biologico es undefined" time="0.004">
     </testcase>
     <testcase classname="VaccinationService - 100% Coverage fetchBiologicos debería mapear correctamente propiedades faltantes en biologicos" name="VaccinationService - 100% Coverage fetchBiologicos debería mapear correctamente propiedades faltantes en biologicos" time="0.001">
     </testcase>
-    <testcase classname="VaccinationService - 100% Coverage fetchSedes debería retornar datos mapeados correctamente" name="VaccinationService - 100% Coverage fetchSedes debería retornar datos mapeados correctamente" time="0.002">
+    <testcase classname="VaccinationService - 100% Coverage fetchSedes debería retornar datos mapeados correctamente" name="VaccinationService - 100% Coverage fetchSedes debería retornar datos mapeados correctamente" time="0.001">
     </testcase>
-    <testcase classname="VaccinationService - 100% Coverage fetchSedes debería lanzar error cuando response.ok es false" name="VaccinationService - 100% Coverage fetchSedes debería lanzar error cuando response.ok es false" time="0.002">
+    <testcase classname="VaccinationService - 100% Coverage fetchSedes debería lanzar error cuando response.ok es false" name="VaccinationService - 100% Coverage fetchSedes debería lanzar error cuando response.ok es false" time="0.001">
     </testcase>
-    <testcase classname="VaccinationService - 100% Coverage fetchSedes debería retornar array vacío cuando data.sede no es array" name="VaccinationService - 100% Coverage fetchSedes debería retornar array vacío cuando data.sede no es array" time="0.001">
+    <testcase classname="VaccinationService - 100% Coverage fetchSedes debería retornar array vacío cuando data.sede no es array" name="VaccinationService - 100% Coverage fetchSedes debería retornar array vacío cuando data.sede no es array" time="0.045">
     </testcase>
-    <testcase classname="VaccinationService - 100% Coverage fetchSedes debería retornar array vacío cuando data.sede es undefined" name="VaccinationService - 100% Coverage fetchSedes debería retornar array vacío cuando data.sede es undefined" time="0.002">
+    <testcase classname="VaccinationService - 100% Coverage fetchSedes debería retornar array vacío cuando data.sede es undefined" name="VaccinationService - 100% Coverage fetchSedes debería retornar array vacío cuando data.sede es undefined" time="0.001">
     </testcase>
-    <testcase classname="VaccinationService - 100% Coverage fetchSedes debería mapear correctamente propiedades faltantes en sedes" name="VaccinationService - 100% Coverage fetchSedes debería mapear correctamente propiedades faltantes en sedes" time="0.001">
+    <testcase classname="VaccinationService - 100% Coverage fetchSedes debería mapear correctamente propiedades faltantes en sedes" name="VaccinationService - 100% Coverage fetchSedes debería mapear correctamente propiedades faltantes en sedes" time="0.002">
     </testcase>
     <testcase classname="VaccinationService - 100% Coverage fetchPatologias debería retornar datos mapeados correctamente" name="VaccinationService - 100% Coverage fetchPatologias debería retornar datos mapeados correctamente" time="0.001">
     </testcase>
-    <testcase classname="VaccinationService - 100% Coverage fetchPatologias debería manejar patologías con DescripcionPatologia undefined" name="VaccinationService - 100% Coverage fetchPatologias debería manejar patologías con DescripcionPatologia undefined" time="0">
+    <testcase classname="VaccinationService - 100% Coverage fetchPatologias debería manejar patologías con DescripcionPatologia undefined" name="VaccinationService - 100% Coverage fetchPatologias debería manejar patologías con DescripcionPatologia undefined" time="0.001">
     </testcase>
-    <testcase classname="VaccinationService - 100% Coverage fetchPatologias debería manejar patologías con DescripcionPatologia null" name="VaccinationService - 100% Coverage fetchPatologias debería manejar patologías con DescripcionPatologia null" time="0.001">
+    <testcase classname="VaccinationService - 100% Coverage fetchPatologias debería manejar patologías con DescripcionPatologia null" name="VaccinationService - 100% Coverage fetchPatologias debería manejar patologías con DescripcionPatologia null" time="0">
     </testcase>
-    <testcase classname="VaccinationService - 100% Coverage fetchPatologias debería retornar array vacío cuando response.ok es false" name="VaccinationService - 100% Coverage fetchPatologias debería retornar array vacío cuando response.ok es false" time="0.002">
+    <testcase classname="VaccinationService - 100% Coverage fetchPatologias debería retornar array vacío cuando response.ok es false" name="VaccinationService - 100% Coverage fetchPatologias debería retornar array vacío cuando response.ok es false" time="0.001">
     </testcase>
     <testcase classname="VaccinationService - 100% Coverage fetchPatologias debería retornar array vacío cuando code no es 200" name="VaccinationService - 100% Coverage fetchPatologias debería retornar array vacío cuando code no es 200" time="0.001">
     </testcase>
-    <testcase classname="VaccinationService - 100% Coverage fetchPatologias debería retornar array vacío cuando patologia no es array" name="VaccinationService - 100% Coverage fetchPatologias debería retornar array vacío cuando patologia no es array" time="0.001">
+    <testcase classname="VaccinationService - 100% Coverage fetchPatologias debería retornar array vacío cuando patologia no es array" name="VaccinationService - 100% Coverage fetchPatologias debería retornar array vacío cuando patologia no es array" time="0.002">
     </testcase>
     <testcase classname="VaccinationService - 100% Coverage fetchPatologias debería retornar array vacío cuando patologia es undefined" name="VaccinationService - 100% Coverage fetchPatologias debería retornar array vacío cuando patologia es undefined" time="0.001">
     </testcase>
-    <testcase classname="VaccinationService - 100% Coverage fetchPatologias debería retornar array vacío cuando patologia es string" name="VaccinationService - 100% Coverage fetchPatologias debería retornar array vacío cuando patologia es string" time="0.002">
+    <testcase classname="VaccinationService - 100% Coverage fetchPatologias debería retornar array vacío cuando patologia es string" name="VaccinationService - 100% Coverage fetchPatologias debería retornar array vacío cuando patologia es string" time="0.001">
     </testcase>
     <testcase classname="VaccinationService - 100% Coverage fetchPatologias debería manejar errores de red y retornar array vacío" name="VaccinationService - 100% Coverage fetchPatologias debería manejar errores de red y retornar array vacío" time="0.002">
     </testcase>
-    <testcase classname="VaccinationService - 100% Coverage fetchPatologias debería manejar errores de JSON parsing" name="VaccinationService - 100% Coverage fetchPatologias debería manejar errores de JSON parsing" time="0.003">
+    <testcase classname="VaccinationService - 100% Coverage fetchPatologias debería manejar errores de JSON parsing" name="VaccinationService - 100% Coverage fetchPatologias debería manejar errores de JSON parsing" time="0.002">
     </testcase>
-    <testcase classname="VaccinationService - 100% Coverage fetchPatologias debería manejar patologías con propiedades adicionales" name="VaccinationService - 100% Coverage fetchPatologias debería manejar patologías con propiedades adicionales" time="0.001">
+    <testcase classname="VaccinationService - 100% Coverage fetchPatologias debería manejar patologías con propiedades adicionales" name="VaccinationService - 100% Coverage fetchPatologias debería manejar patologías con propiedades adicionales" time="0.051">
     </testcase>
   </testsuite>
 </testsuites>
