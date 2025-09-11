@@ -2,7 +2,6 @@ import { useState, useEffect, useCallback } from 'react';
 import { VacunaItem, Biologico, Sede } from '../types/vaccination.types';
 import { vaccinationService } from '../services/vaccination.service';
 import { VACCINATION_CONFIG } from '../constants/vaccination.constants';
-import { tokenUtils } from '../utils/token.utils';
 
 export const useVaccinationData = () => {
     const [datos, setDatos] = useState<VacunaItem[]>([]);
@@ -16,7 +15,6 @@ export const useVaccinationData = () => {
             setCargando(true);
             setError(null);
             const data = await vaccinationService.fetchVacunas(codigoMaterial);
-
             setDatos(data);
         } catch (err: any) {
             setError(err.message || 'Error desconocido');
@@ -29,28 +27,22 @@ export const useVaccinationData = () => {
         try {
             setCargando(true);
 
-            // Intentar cargar token desde sessionStorage
-            const tokenDeSession = tokenUtils.getFromSession();
-            if (tokenUtils.isValid(tokenDeSession)) {
-                vaccinationService.setTokenInfo(tokenDeSession);
-            }
-
             // Cargar datos de catálogos y vacunas en paralelo
-            const [biologicosData, sedesData] = await Promise.all([
+            const [biologicosData, sedesData, vacunasData] = await Promise.all([
                 vaccinationService.fetchBiologicos(),
                 vaccinationService.fetchSedes(),
+                vaccinationService.fetchVacunas(VACCINATION_CONFIG.INITIAL_COD_MAT_SIEPS),
             ]);
 
             setBiologicos(biologicosData);
             setSedes(sedesData);
-
-            await fetchVacunas(VACCINATION_CONFIG.INITIAL_COD_MAT_SIEPS);
+            setDatos(vacunasData);
         } catch (error) {
             setError('Error al cargar los datos iniciales');
         } finally {
             setCargando(false);
         }
-    }, [fetchVacunas]);
+    }, []);
 
     useEffect(() => {
         loadInitialData();
