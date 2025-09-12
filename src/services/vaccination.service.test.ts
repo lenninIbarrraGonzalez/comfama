@@ -38,12 +38,11 @@ describe('VaccinationService - 100% Coverage', () => {
             expect(result).toEqual(vacunasMock);
 
             expect(mockFetch).toHaveBeenCalledWith(
-                'https://api.example.com/consultar?COD_MAT_SIEPS=12345&Token=na',
+                'https://api.example.com/consultar?COD_MAT_SIEPS=12345',
                 expect.objectContaining({
                     method: 'GET',
                     headers: {
                         Accept: 'application/json',
-                        Authorization: 'Bearer na',
                     },
                     mode: 'cors',
                 })
