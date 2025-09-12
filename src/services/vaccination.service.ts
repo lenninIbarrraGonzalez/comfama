@@ -15,13 +15,11 @@ class VaccinationService {
     async fetchVacunas(codigoMaterial: string): Promise<VacunaItem[]> {
         const url = new URL(API_ENDPOINTS.CONSULTAR);
         url.searchParams.append('COD_MAT_SIEPS', codigoMaterial);
-        url.searchParams.append('Token', 'na');
 
         const response = await fetch(url.toString(), {
             method: 'GET',
             headers: {
                 Accept: 'application/json',
-                Authorization: 'Bearer na',
             },
             mode: 'cors',
         });
